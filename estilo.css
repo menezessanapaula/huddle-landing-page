@@ -1,0 +1,103 @@
+@charset "UTF-8";
+@import url('https://fonts.googleapis.com/css2?family=Open+Sans:ital,wght@0,300..800;1,300..800&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap');
+
+/*CSS Reset*/
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Poppins', sans-serif;
+}
+
+:root {
+    --purple: hsl(257, 40%, 49%);
+    --Magenta: hsl(300, 69%, 71%);
+    --white: hsl(0, 0%, 100%);
+}
+
+html, body {
+    overflow: hidden;
+    background-color: var(--purple);
+    background-image: url(images/bg-desktop.svg);
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: top;
+}
+
+.logo {
+    width: 15rem;
+    padding: 2rem;
+}
+
+.hero {
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    align-items: center; 
+}
+
+.mockups {
+    padding: 10rem;
+}
+
+.content {
+    color: var(--white);
+    max-width: 32rem;
+    letter-spacing: 1.6;
+    line-height: 1.4;
+    font-family: 'Open Sans',sans-serif;  
+    text-align: left;
+}
+
+.content h1 {
+    font-size: 2.5rem;
+    font-weight: 500;
+}
+
+.content p {
+    line-height: 1.6;
+    padding: 1rem 0 2rem 0;
+    font-weight: 300;
+}
+
+.btn-register {
+    background-color: var(--white);
+    color: var(--purple);
+    border: none;
+    padding: 0.7rem 3.5rem;
+    border-radius: 2rem;
+    box-shadow: 0px 10px 20px rgba(0, 0, 0, 0.2);
+}
+
+.btn-register:hover {
+    background-color: var(--Magenta);
+    cursor: pointer;
+    transition: 0.3s;
+    color: var(--white);
+}
+
+footer {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 2rem 5rem;
+}
+
+.social-media {
+    position: absolute;
+    bottom: 5rem;
+    right: 14rem;
+}
+
+.social-media img:hover {
+    cursor: pointer;
+    transition: 0.3s;
+    color: var(--Magenta);
+}
+
+.social-media img {
+    width: 2rem;
+    margin: 0 0.5rem;
+    cursor: pointer;
+}
+
